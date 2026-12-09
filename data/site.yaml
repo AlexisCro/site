@@ -1,0 +1,5 @@
+# Réglages du site (éditables dans Pages CMS à partir de la brique 2).
+title: Mon site photo
+description: Photographies de voyage et prestations photo.
+# Code de site GoatCounter (ex. « monsite » pour monsite.goatcounter.com). Vide = mesure désactivée.
+goatcounter: ""
