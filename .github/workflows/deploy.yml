@@ -1,0 +1,70 @@
+name: Déploiement
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Un seul déploiement à la fois ; on n'interrompt pas un déploiement en cours.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: 0.170.1
+  HTMLTEST_VERSION: 0.17.0
+
+jobs:
+  build:
+    name: Construire et vérifier
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+
+      - name: Installer Hugo
+        run: |
+          curl -fsSLo "${RUNNER_TEMP}/hugo.deb" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${RUNNER_TEMP}/hugo.deb"
+          hugo version
+
+      - name: Installer htmltest
+        run: |
+          curl -fsSL "https://github.com/wjdp/htmltest/releases/download/v${HTMLTEST_VERSION}/htmltest_${HTMLTEST_VERSION}_linux_amd64.tar.gz" \
+            | tar -xz -C "${RUNNER_TEMP}" htmltest
+          echo "${RUNNER_TEMP}" >> "${GITHUB_PATH}"
+
+      - name: Vérifier le HTML
+        run: |
+          hugo --gc --minify --panicOnWarning --baseURL / --destination public-check
+          htmltest -c .htmltest.yml
+
+      - name: Construire le site
+        run: hugo --gc --minify --panicOnWarning
+
+      - name: Préparer l'artefact GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    name: Déployer sur GitHub Pages
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+
+  # Propose de monter le squelette (sous-module themes/blog-theme) quand il évolue.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: weekly

@@ -1,0 +1,5 @@
+# htmltest : vérifie une version du site construite avec --baseURL / dans public-check/
+# (le site publié vit sous /site/, que htmltest ne sait pas résoudre).
+DirectoryPath: public-check
+CheckExternal: false
+IgnoreDirectoryMissingTrailingSlash: true
