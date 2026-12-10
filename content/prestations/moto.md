@@ -1,6 +1,6 @@
 ---
 title: Moto
-draft: true
+draft: false
 description: test de résumé
 photos:
   - image: /images/dsc3074.jpg
