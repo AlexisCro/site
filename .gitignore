@@ -1,7 +1,7 @@
 # Sorties de build Hugo
 public/
 public-check/
-resources/_gen/
+**/resources/_gen/
 .hugo_build.lock
 
 # Cache et journal de htmltest
