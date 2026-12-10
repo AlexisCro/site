@@ -1,0 +1,12 @@
+# URL publique du site. À changer quand le nom de domaine sera branché (voir README).
+baseURL: https://alexiscro.github.io/site/
+locale: fr-FR
+defaultContentLanguage: fr
+timeZone: Europe/Paris
+# Titre de repli : le titre affiché se règle dans data/site.yaml.
+title: Mon site photo
+
+theme: blog-theme
+
+enableRobotsTXT: true
+disableKinds: [taxonomy, term]
