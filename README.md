@@ -11,6 +11,8 @@ Site publié : https://alexiscro.github.io/site/
 | `hugo.yaml` | Configuration Hugo (URL publique, langue, thème). |
 | `data/site.yaml` | Titre, description, code GoatCounter. |
 | `data/theme.yaml` | Couleurs et polices. |
+| `.pages.yml` | Configuration de l'espace administrateur (Pages CMS). |
+| `assets/images/` | Photos envoyées depuis le CMS (exports web uniquement, jamais les originaux). |
 | `content/` | Pages et contenu des modules. |
 | `themes/blog-theme/` | Le squelette, en sous-module git figé sur une version. |
 | `.github/workflows/deploy.yml` | Build, vérification et déploiement sur GitHub Pages. |
@@ -38,6 +40,19 @@ hugo --gc --minify --panicOnWarning
 ## Publier
 
 Tout commit sur `main` (depuis git ou depuis Pages CMS) construit et déploie le site en 1 à 2 minutes. Les pull requests sont construites et vérifiées sans être déployées.
+
+## Espace administrateur (Pages CMS)
+
+1. Aller sur https://app.pagescms.org et se connecter avec GitHub.
+2. Installer l'application GitHub Pages CMS sur le dépôt `site` quand c'est demandé, puis ouvrir le projet.
+3. Le menu reprend `.pages.yml` : **Réglages du site**, **Apparence**, **Prestations** (réglages du module et liste des prestations).
+4. Chaque enregistrement crée un commit sur `main` : le site est à jour 1 à 2 minutes plus tard.
+
+Inviter quelqu'un sans compte GitHub : dans le projet, **Collaborators → Invite collaborator**, saisir son adresse email. La personne se connecte ensuite avec cette adresse.
+
+Activer un module : dans ses réglages, **État du module : Actif**. Il apparaît dans la navbar dès qu'il contient au moins une page qui n'est pas en brouillon.
+
+`.pages.yml` est copié depuis `exampleSite/.pages.yml` du squelette : le réaligner à chaque montée de version du squelette.
 
 ## Mettre à jour le squelette
 
