@@ -29,7 +29,7 @@ prices:
       choix afin que ces personnes puissent accéder aux photos.
   - name: Forfait Medium
     kind: from
-    amount: 150
+    amount: 150.5
     description: >-
       Préparation et échanges en amont
 
