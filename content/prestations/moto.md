@@ -1,0 +1,26 @@
+---
+title: Moto
+draft: true
+description: test de résumé
+photos:
+  - image: /images/dsc3074.jpg
+    alt: Ambiance brumeuse pour une séance photo moto
+  - image: /images/dsc3088.jpg
+    alt: Ambiance brumeuse lors d'une séance photo moto
+prices:
+  - name: Forfait Base
+    kind: from
+    amount: 110
+    description: >-
+      Préparation et échanges en amont
+
+      Séance photo
+
+      Déplacement dans un rayon de 20km
+
+      4 photos post-traitées
+
+      Livraisons des photos au format JPEG via une galerie numérique
+      individuelle, vous pourrez partager le lien avec les personnes de votre
+      choix afin que ces personnes puissent accéder aux photos.
+---
