@@ -43,3 +43,5 @@ prices:
       individuelle, vous pourrez partager le lien avec les personnes de votre
       choix afin que ces personnes puissent accéder aux photos.
 ---
+
+> Chaque prestations comprend le déplacement dans un rayon de 20km à partir de l'adresse du photographe. Au delà, le calcul se base sur les indemnités kilométriques.
