@@ -53,4 +53,4 @@ prices:
 
 Que vous rouliez en roadster, sportive, trail, custom ou néo-rétro, votre moto raconte une histoire. Lors d’un shooting dédié, on capte l’énergie du roulage, les lignes de votre bécane et l’authenticité de votre posture — en statique comme en mouvement (selon le spot et les conditions).
 
-> Chaque prestations comprend le déplacement dans un rayon de 20km à partir de l'adresse du photographe. Au delà, le calcul se base sur les indemnités kilométriques.
+*Chaque prestations comprend le déplacement dans un rayon de 20km à partir de l'adresse du photographe. Au delà, le calcul se base sur les indemnités kilométriques.*
