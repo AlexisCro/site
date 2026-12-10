@@ -1,5 +1,5 @@
 ---
-title: Moto
+title: Shooting moto
 draft: false
 description: test de résumé
 photos:
@@ -29,7 +29,7 @@ prices:
       choix afin que ces personnes puissent accéder aux photos.
   - name: Forfait Medium
     kind: from
-    amount: 150.5
+    amount: 150
     description: >-
       Préparation et échanges en amont
 
