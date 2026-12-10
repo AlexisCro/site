@@ -16,3 +16,6 @@ tmp/
 .env
 .env.*
 .claude/settings.local.json
+
+# Généré par js.Build de Hugo (aide pour les éditeurs)
+jsconfig.json
